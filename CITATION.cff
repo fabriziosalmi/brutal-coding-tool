@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: "If you use brutal-coding-tool in research, benchmarks, or production documentation, please cite it as below."
+title: "brutal-coding-tool"
+abstract: "Audit your vibecode and make it brutally solid :)"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/brutal-coding-tool"
+url: "https://github.com/fabriziosalmi/brutal-coding-tool"
+license: "MIT"
+version: "0.1.0"
+date-released: "2026-07-19"
+keywords:
+  - "ai"
+  - "code-review"
+  - "gemini"
+  - "repo-audit"
+  - "typescript"
+  - "llm-security"
+  - "artificial-intelligence"
+  - "llm"
+  - "developer-tools"
+  - "cybersecurity"
+  - "security-tooling"
+  - "open-source"
